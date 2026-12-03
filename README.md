@@ -18,3 +18,10 @@ The code used GPIO 14 to output the DMX-TTL signal.
 Artnet DMX universe might be switched though GPIO 27
 
 To make the project work, the littlefs files from the data directory have to be uploaded to the ESP.
+
+## sound2dmx (Master/Slave variant)
+
+The folder [`sound2dmx/`](sound2dmx/) contains a separate PlatformIO project:
+sound-reactive control of several fixtures, one ESP32 box per fixture, synchronised
+via ESP-NOW with automatic master/slave election. Supports WEMOS D1 Mini ESP32 and
+Heltec WiFi Kit 32 V2. See [`sound2dmx/README.md`](sound2dmx/README.md).
