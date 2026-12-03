@@ -78,6 +78,9 @@ uses different pins and is not covered by these environments.
 | DMX cable | ~20 cm, XLR 3-pin (female for DMX IN, male for DMX OUT) |
 | Microphone | INMP441 I²S module – only needed in the box that becomes master (recommended in every box) |
 | Housing | 3D printed, see below |
+| Heat-set inserts | 4 × M3 × 4 × 5 (M3, length 4 mm, Ø 5 mm) |
+| Screws | 4 × M3 × 5 mm countersunk |
+| Plunger for the PRG button | carbon fibre rod Ø 3 mm, approx. 7 mm long |
 
 ## Wiring
 
@@ -124,7 +127,9 @@ STL files in [`stl/`](stl/):
 | [`DMX_body_vx1.stl`](stl/DMX_body_vx1.stl) | Body | 35 × 72 × 47.6 |
 | [`DMX_deckel_vx1.stl`](stl/DMX_deckel_vx1.stl) | Lid | 35 × 72 × 19.3 |
 
-Body and lid are screwed together.
+Body and lid are screwed together with 4 M3 × 5 mm countersunk screws into
+4 M3 × 4 × 5 heat-set inserts. A short carbon fibre rod (Ø 3 mm, approx. 7 mm long)
+serves as a plunger to press the on-board PRG button from outside the housing.
 
 ## Build & flash
 
