@@ -73,7 +73,8 @@ uses different pins and is not covered by these environments.
 | ESP32 board | WEMOS D1 Mini ESP32 + 0.96" OLED, or Heltec WiFi Kit 32 V2 |
 | RS485 transceiver | SP3485 breakout (3.3 V, SparkFun-style) |
 | Power supply | Mean Well IRM-05-5 (230 V AC → 5 V DC) |
-| Mains inlet | IEC C14 panel plug that protrudes from the housing (e.g. Schurter 6048), plus fuse |
+| Mains inlet | IEC C14 panel plug, screw mounting, solder terminals: Schurter 6162.0040 (series 6048), e.g. [Bürklin order no. 59P7744](https://www.buerklin.com/en/p/schurter/device-connectors/6162-0040/59P7744); plus fuse |
+| Screws for the C14 inlet | 2 × self-tapping countersunk screw 3 × 10 mm |
 | Push button | panel-mount momentary button |
 | DMX cable | ~20 cm, XLR 3-pin (female for DMX IN, male for DMX OUT) |
 | Microphone | INMP441 I²S module – only needed in the box that becomes master (recommended in every box) |
@@ -130,6 +131,7 @@ STL files in [`stl/`](stl/):
 Body and lid are screwed together with 4 M3 × 5 mm countersunk screws into
 4 M3 × 4 × 5 heat-set inserts. A short carbon fibre rod (Ø 3 mm, approx. 7 mm long)
 serves as a plunger to press the on-board PRG button from outside the housing.
+The C14 inlet is fixed to the body with 2 self-tapping countersunk screws 3 × 10 mm.
 
 ## Build & flash
 
